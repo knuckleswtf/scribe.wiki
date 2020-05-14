@@ -6,7 +6,7 @@ Originally contributed by @ajcastro
 ```php
 use App\User;
 use Illuminate\Routing\Route;
-use Knucles\Scribe\Extracting\Strategies\Responses\ResponseCalls;
+use Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls;
 
 class ResponseCallsWithUserAuth extends ResponseCalls
 {
