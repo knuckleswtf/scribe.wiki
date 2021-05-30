@@ -7,10 +7,11 @@ Originally contributed by @ajcastro
 use App\User;
 use Illuminate\Routing\Route;
 use Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls;
+use Illuminate\Http\Request;
 
 class ResponseCallsWithUserAuth extends ResponseCalls
 {
-    protected function prepareRequest(Route $route, array $rulesToApply, array $urlParams, array $bodyParams, array $queryParams, array $headers)
+    protected function prepareRequest(Route $route, array $rulesToApply, array $urlParams, array $bodyParams, array $queryParams, array $headers): Request
     {
         $request = parent::prepareRequest($route, $rulesToApply, $urlParams, $bodyParams, $queryParams, $headers);
 
