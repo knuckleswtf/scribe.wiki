@@ -1,1 +1,1 @@
-- [Scribe Plugin to generate API doc from spatie/laravel-data](https://github.com/deniskorbakov/laravel-data-scribe)
+- [Plugin to generate API doc from spatie/laravel-data](https://github.com/deniskorbakov/laravel-data-scribe)
