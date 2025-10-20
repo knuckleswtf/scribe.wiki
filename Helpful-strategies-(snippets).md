@@ -101,3 +101,6 @@ class MyGetFromDocBlocks extends GetFromDocBlocks
     }
 }
 ```
+
+## Accessing URL parameters on FormRequests
+See the discussions in https://github.com/knuckleswtf/scribe/issues/594
